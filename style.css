@@ -1,0 +1,136 @@
+/*
+.featured-title {
+    font-family:  'serif' , 'Playfair Display';
+    font-size: 32px;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+    margin-top: 20px;
+}
+*/
+
+
+body {
+  font-family: sans-serif;
+}
+
+
+h4, h3 , h2  {
+  font-family: "sans-serif" ;
+  color: black;
+}
+
+
+
+a , .call_email_text {
+    opacity: 70%;
+    text-decoration: none;
+    color: black;
+    line-height: 30px;
+    font-size: 14px;
+}
+
+angle img {
+    transform: rotate(180);
+}
+
+
+
+.call_email img{
+    height: 25px;
+    width: 25px;
+}
+
+
+li{
+    list-style-type: none;
+   
+}
+.inline{
+    display: flex;
+    flex-direction: row;
+}
+.div1{
+    
+    display: flex;
+    flex-direction: column;
+   
+
+}
+
+
+.foot{
+    display: flex;
+    flex-direction: row;
+
+}
+.image_height img{
+    height: 1.75rem;
+
+    
+}
+
+.be_the_first{
+    background-color: #232323;
+}
+
+
+#category_button{
+    height: 42px;
+    width: 140px;
+    border-radius: 50PX ;
+    border: none;
+    border-color: red;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.small_text ul{
+    font-size: 10px;
+}
+
+
+.flag{
+    height: 12px;
+    width: 20px;
+}
+
+.small_text_2 span{
+    font-size: 12px;
+}
+
+.small_text_1 span{
+    font-size: 14px;
+    
+}
+
+.logo img{
+    height: 40px;
+    width: 40px;
+}
+
+.imagediv{
+    height: 25px;
+    width: 25px;
+    opacity: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
